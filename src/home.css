@@ -1,0 +1,140 @@
+.home{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 20px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+}
+.box h2{
+    position: absolute;
+    top: 28%;
+    left: 17%;
+    font-size: 50px;
+    line-height: 1.5;
+}
+.container p{
+    width: 670px;
+    text-align: justify;
+    margin-top: 40px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+.box img{
+    position: absolute;
+    right: 10%;
+    bottom: 0;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    width: 1000px;
+    height: 500px;
+}
+.dots {
+    position: absolute;
+    bottom: 20%;
+   display: flex;
+   justify-content: start;
+   gap: 10px;
+   margin-top: 35px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: white;  
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #ffc107; 
+}
+@media (max-width: 576px) {
+    .box {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    .box h2 {
+        position: static;
+        font-size: 28px;
+        margin-top: 20px;
+    }
+
+    .container p {
+        width: 100%;
+        margin: 20px auto;
+        text-align: justify;
+        letter-spacing: 0;
+        font-size: 20px;
+    }
+
+    .box img {
+        position: static;
+        width: 90%;
+        height: 200px;
+        margin: 20px 0;
+    }
+
+    .btn {
+        margin-bottom: 15px;
+    }
+
+    .dots {
+        position: static;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+}
+
+/* Tablets: max-width 992px */
+@media (max-width: 992px) and (min-width: 577px) {
+    .box {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    .box h2 {
+        position: static;
+        font-size: 36px;
+        margin-top: 20px;
+    }
+
+    .container p {
+        width: 80%;
+        margin: 20px auto;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .box img {
+        position: static;
+        width: 80%;
+        height: auto;
+        margin: 20px 0;
+    }
+
+    .btn {
+        margin-bottom: 15px;
+    }
+
+    .dots {
+        position: static;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+}
+
+
+
+
+
+
