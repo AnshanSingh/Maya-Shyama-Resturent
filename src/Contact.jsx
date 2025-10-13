@@ -8,23 +8,75 @@ const Contact = () => {
         <h2 className="font-dancing-script text-white contact-heading">
           Contact Us
         </h2>
-        <div className="get-in text-center text-white">
-          <h2>How To Get In Touch ?</h2>
-         <p className="text-center  m-auto">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos vel non temporibus libero dolorum voluptatem adipisci tempore illum iure expedita?</p>
+        <div className="row mt-4">
+          <div className="col-12 col-md-3 col-sm-2">
+            <div className="item1 border">
+              <div className="item1-img">
+              <img src="orange.png" alt="" />
+              <h3 style={{color: '#416940', marginLeft:' 25px'}}>Sweet Oranges</h3>
+              <h4 style={{color: '#416940', marginLeft:' 25px'}}>Fruit Oranges</h4>
+              <h5 style={{color: '#416940', marginLeft:' 25px'}}>₹119.00</h5>
+              <button style={{marginLeft:' 25px'}} className="addCart"><i class="fa-solid fa-cart-plus"></i>Add to cart</button>
+              </div>
+            </div>
+          </div>
+           <div className="col-12 col-md-3 col-sm-2 parent-item">
+            <div className="item1 border">
+               <div className="item1-img">
+              <img src="pear.png" alt="" />
+              <h3 style={{color: '#416940', marginLeft:' 25px',}}>Sweet Oranges</h3>
+              <h4 style={{color: '#416940', marginLeft:' 25px'}}>Fruit Oranges</h4>
+              <h5 style={{color: '#416940', marginLeft:' 25px'}}>₹119.00</h5>
+              <button style={{marginLeft:' 25px'}} className="addCart"><i class="fa-solid fa-cart-plus"></i>Add to cart</button>
+              </div>
+            </div>
+          </div>
+           <div className="col-12 col-md-3 col-sm-2">
+            <div className="item1 border">
+               <div className="item1-img">
+              <img src="pineapple.png" alt="" />
+              <h3 style={{color: '#416940', marginLeft:' 25px'}}>Sweet Oranges</h3>
+              <h4 style={{color: '#416940', marginLeft:' 25px'}}>Fruit Oranges</h4>
+              <h5 style={{color: '#416940', marginLeft:' 25px'}}>₹119.00</h5>
+              <button style={{marginLeft:' 25px'}} className="addCart"><i class="fa-solid fa-cart-plus"></i>Add to cart</button>
+              </div>
+            </div>
+          </div>
+           <div className="col-12 col-md-3 col-sm-2">
+            <div className="item1 border">
+               <div className="item1-img">
+              <img src="strawberry.png" alt="" />
+              <h3 style={{color: '#416940', marginLeft:' 25px'}}>Sweet Oranges</h3>
+              <h4 style={{color: '#416940', marginLeft:' 25px'}}>Fruit Oranges</h4>
+              <h5 style={{color: '#416940', marginLeft:' 25px'}}>₹119.00</h5>
+              <button style={{marginLeft:' 25px'}} className="addCart"><i class="fa-solid fa-cart-plus"></i>Add to cart</button>
+              </div>
+            </div>
+          </div>
         </div>
-        <div className="d-flex align-items-center justify-content-between">
-          <div className="left-container text-white">
-            <p className="mb-1 p-0">Address</p>
-            <p className="m-0 p-0">
-              Plot No. 240, ITI Road, Patel Nagar Rd, Fatehpur, Uttar Pradesh
-              212601
-            </p>
-            <p className="mb-1 p-0">Phone Number</p>
-            <p className="m-0 p-0">+91 800 524 XXXX</p>
-            <p className="mb-1 p-0">Email Address</p>
-            <p className="m-0 p-0">mayashayma@tech.com</p>
-            <p className="mt-1 p-0">Follow Me</p>
 
+
+          <div className="phone-1">
+            <img src="phone.png" alt="" />
+          </div>
+
+          <div className="phone-img"> {/* overlap -img */}
+            <img src="phone.png" alt="" />
+          </div>
+
+          <div className="delivery-boy bg-white">
+            <div className="on-time d-flex align-items-center justify-content-between">
+              <div className="img-side">
+                <img src="delivery.png" alt="" />
+              </div>
+              <div className="text-side">
+                <article>Making The Market To <br /> <span style={{color: "#416940"}}>Your Home</span></article>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br /> Repellendus illum aut eveniet officiis quae eligendi sapiente, <br /> culpa accusantium sit possimus.</p>
+              </div>
+            </div>
+          </div>
+       
+        <div className="d-flex align-items-center justify-content-between">
             <div className="d-flex align-items-center m-0 p-0 insta">
               <div className="btn-square btn btn-primary flex-shrink-0">
                 <i className="fa fa-phone text-white"></i>
@@ -35,25 +87,12 @@ const Contact = () => {
               <div className="btn-square btn btn-primary flex-shrink-0">
               <i className="fa-brands fa-facebook text-white"></i>
               </div>
-              <div className="btn-square btn btn-primary flex-shrink-0">
+              <div className="btn-square btn btn-primary flex-shrink-0">  
               <i className="fa-brands fa-whatsapp text-white"></i>
               </div>
             </div>
-            {/* <p className="mt-1 p-0">Follow Me</p> */}
-          </div>
           <div className="right-container">
-            <div className="text-center user-name gap-4">
-              <h2 className="text-white">For Fast Services</h2>
-                <div className="name d-flex align-items-center mb-2">
-                <input type="text" placeholder="Your Name" />
-                <input type="text" placeholder="Your Email" />
-                </div>
-                <div className="massage">
-                    <input className="w-100" type="text" placeholder="Phone Number" />
-                    <textarea className="w-100 message" name="name" id="" placeholder="message"></textarea>
-                </div>
                 <button className="btn p-2">Book A Table</button>
-            </div>
           </div>
         </div>
         <br />

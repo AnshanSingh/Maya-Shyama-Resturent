@@ -1,5 +1,6 @@
 .contact{
-    background-color: rgba(0, 0, 0, 0.9);
+    /* background-color: rgba(0, 0, 0, 0.9); */
+    background-color: #416940;
 }
 .contact-heading {
   position: relative;
@@ -19,6 +20,62 @@
   transform: scaleX(0.3); 
   transform-origin: center;
   animation: growShrink 2s infinite ease-in-out;
+}
+.item1{
+  width: 280px;
+  height: auto;
+  padding: 20px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1),
+            0 0 8px rgba(255, 255, 255, 0.5); 
+  background-color: white;
+  border-radius: 20px;
+}
+
+.item1-img img{
+  width: 180px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+.addCart{
+  background-color: #416940;
+  color: white;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+}
+.phone-img{
+  position: relative;
+  width: 300px;
+  border-radius: 10px;
+}
+.phone-img img{
+  position: absolute;
+  width: 330px;
+  bottom: -217px;
+  left: 560px;
+  transform: rotate(15deg);
+}
+.phone-1{
+  position: relative;
+  border-radius: 10px;
+}
+.phone-1 img{
+  position: absolute;
+  width: 300px;
+  bottom: -217px;
+  left: 330px;
+  filter: brightness(70%);
+}
+.delivery-boy{
+  margin-top: 80px;
+  border-radius: 10px;
+}
+.text-side article{
+  font-size: 40px;
 }
 
 @keyframes growShrink {
